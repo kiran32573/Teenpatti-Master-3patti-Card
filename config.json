@@ -1,4 +1,5 @@
 {
   "action": "close",
-  "link": "https://google.com"
+  "link": "https://example.com",
+  "show_ads": true
 }
