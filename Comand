@@ -1,6 +1,7 @@
 {
   "action": "close",
   "link": ""
+  "show_ads": flase
 }
 
 ---
@@ -8,6 +9,7 @@
 {
   "action": "link",
   "link": "https://example.com"
+  "show_ads": true
 }
 
 ---
@@ -15,4 +17,5 @@
 {
   "action": "both",
   "link": "https://example.com"
+  "show_ads": true
 }
